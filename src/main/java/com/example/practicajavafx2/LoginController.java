@@ -16,11 +16,11 @@ import java.util.ResourceBundle;
 
 public class LoginController implements Initializable {
 
-    private final String usuarioAdmin = "Admin";
-    private final String claveAdmin = "Admin";
+    private final String usuarioAdmin = "admin";
+    private final String claveAdmin = "1234";
 
-    private final String usuarioCajero = "Cajero";
-    private final String claveCajero = "Cajero";
+    private final String usuarioCajero = "cajero";
+    private final String claveCajero = "1234";
 
     // Labels
     @FXML
@@ -64,14 +64,14 @@ public class LoginController implements Initializable {
         String rolIngresado = cbxRol.getValue();
 
         if(usuarioIngresado.isEmpty() || claveIngresada.isEmpty() || rolIngresado == null){
-            lblValidacion.setText("NO DEJES LOS CAMPOS VACIOS!!!");
+            lblValidacion.setText("No debes dejar campos vacios");
             return;
         }
 
         if (usuarioIngresado.equals(usuarioAdmin)
                 && claveIngresada.equals(claveAdmin) && rolIngresado.equals("Administrador")) {
 
-            lblValidacion.setText("ACCESO CORRECTO COMO ADMINISTRADOR!");
+            lblValidacion.setText("ACCESO CONCEDIDO COMO ADMINISTRADOR");
             try {
                 cambiarVentana("administrador.fxml", "Administrador");
             } catch (IOException e) {

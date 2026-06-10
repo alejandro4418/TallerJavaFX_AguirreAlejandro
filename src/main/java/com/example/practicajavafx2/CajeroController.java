@@ -14,9 +14,9 @@ public class CajeroController {
     @FXML
     public Label lblCedulaCliente;
     @FXML
-    public Label lblTelefonoCliente;
+    public Label lblCorreoCliente;
     @FXML
-    public Label lblDireccionCliente;
+    public Label lblCompraCliente;
 
     //TextField
     @FXML
@@ -24,7 +24,7 @@ public class CajeroController {
     @FXML
     public TextField txtCedulaCliente;
     @FXML
-    public TextField txtTelefonoCliente;
+    public TextField txtCorreoCliente;
     @FXML
-    public TextField txtDireccionCliente;
+    public TextField txtCompraCliente;
 }
